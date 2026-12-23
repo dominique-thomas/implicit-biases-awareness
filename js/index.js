@@ -2,7 +2,7 @@
  * Project: Implicit Biases Awareness Training
  * Description: Main JavaScript file for handling user flow, module state, and video interaction on the training homepage.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 //----------------------------------------
 //          Variable declarations

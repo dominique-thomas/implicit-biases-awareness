@@ -2,7 +2,7 @@
  * Project: Implicit Biases Awareness Training
  * Description: JavaScript functionality for generating and displaying the certificate of completion, including user name and completion status.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 //----------------------------------------
 //          Variable declarations
